@@ -1,6 +1,17 @@
 # GitHub Copilot Certification (GH-300) — Study Guide & Practice Repository
 
-Welcome to the **GH-300 GitHub Copilot Certification** study repository! This folder organizes exam domains, practice questions, study cards, and hands-on VS Code / CLI demonstrations into six structured modules aligned with the official GH-300 exam curriculum.
+Welcome to the **GH-300 GitHub Copilot Certification** study repository! This folder organizes exam domains, practice questions, study cards, published video walkthroughs, and hands-on VS Code / CLI demonstrations into six structured modules aligned with the official GH-300 exam curriculum.
+
+---
+
+## 🎥 Published Video Walkthroughs
+
+Watch the live VS Code demos and exam breakdowns mapped to each module:
+
+| Topic & Video Link | Related Module | What You'll See |
+| :--- | :--- | :--- |
+| [Master GitHub Copilot Ghost Text & FIM in VS Code (Real Python Demo) \| GH-300 Certification](https://youtu.be/tqhbzktAc3I) | `03_How_GitHub_Copilot_Works_and_Handles_Data` / `02_GitHub_Copilot_Plans_and_Features` | Real-time inline completions, Ghost Text, and Fill-in-the-Middle (FIM) context in Python |
+
 
 ---
 
@@ -39,6 +50,7 @@ To run the practical demos alongside your study notes:
 
 ## 🎯 Exam Readiness Checklist
 
+- [ ] Watch the published walkthroughs and pair them with the corresponding domain folders
 - [ ] Review all domain summaries and checklists across folders `01` through `06`
 - [ ] Practice identifying **Context Variables (`#`)** vs. **Chat Participants (`@`)** vs. **Slash Commands (`/`)**
 - [ ] Memorize **Content Exclusion** rules (`fnmatch` patterns, repo/org admin configuration, no `.copilotignore` file)
