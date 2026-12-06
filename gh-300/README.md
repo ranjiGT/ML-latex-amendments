@@ -12,6 +12,7 @@ Watch the live VS Code demos and exam breakdowns mapped to each module:
 | :--- | :--- | :--- |
 | [Master GitHub Copilot Ghost Text & FIM in VS Code (Real Python Demo) \| GH-300 Certification](https://youtu.be/tqhbzktAc3I) | `03_How_GitHub_Copilot_Works_and_Handles_Data` / `02_GitHub_Copilot_Plans_and_Features` | Real-time inline completions, Ghost Text, and Fill-in-the-Middle (FIM) context in Python |
 | [Stop Context Switching: How to Use GitHub Copilot Inline Chat for Faster Coding](https://youtu.be/HKOwt2uwE1Q) | `05_Developer_Use_Cases_for_AI` / `02_GitHub_Copilot_Plans_and_Features` | Staying inside the editor with Inline Chat to speed up coding and edits |
+| [Stop Writing Long Prompts! GitHub Copilot Slash Commands Explained](https://youtu.be/6pq4zWYzKmE) | `02_GitHub_Copilot_Plans_and_Features` / `04_Prompt_Crafting_and_Prompt_Engineering` | Fast built-in slash commands for common developer workflows |
 
 
 ---
